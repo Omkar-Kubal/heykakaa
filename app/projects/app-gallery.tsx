@@ -36,20 +36,20 @@ export function AppGallery() {
         {filtered.length === 0 && <p className="hk-empty">No apps match “{query}”.</p>}
         {filtered.map((app) => (
           <article className="hk-card" key={app.name}>
-              <PlayStoreLink appName={app.name} className="hk-card-banner" href={app.playUrl} ariaLabel={`Get ${app.name} on Google Play`}>
+              <PlayStoreLink appName={app.name === "Sync Spend" ? "SyncSpend" : app.name} className="hk-card-banner" href={app.playUrl} ariaLabel={`Get ${app.name} on Google Play`}>
                 <Image src={app.shareImage} alt={app.shareImageAlt} width={app.shareImageWidth} height={app.shareImageHeight} />
               </PlayStoreLink>
             <div className="hk-card-title-row">
               <Image className="hk-card-icon" src={app.icon} alt="" width={56} height={56} />
               <div>
-                <h3><a href={`/projects/${app.name.toLowerCase()}`}>{app.name}: {app.shortDescription}</a></h3>
+                <h3><a href={`/projects/${app.name.toLowerCase().replace(" ", "")}`}>{app.name}: {app.shortDescription}</a></h3>
                 <span className="hk-pill">Android app</span>
               </div>
             </div>
             <p className="hk-card-description">{app.description}</p>
             <div className="hk-card-bottom">
               <span>Available on Google Play</span>
-              <PlayStoreLink appName={app.name} className="hk-small-button" href={app.playUrl}>
+              <PlayStoreLink appName={app.name === "Sync Spend" ? "SyncSpend" : app.name} className="hk-small-button" href={app.playUrl}>
                 View app <ArrowUpRight aria-hidden="true" size={13} />
               </PlayStoreLink>
             </div>

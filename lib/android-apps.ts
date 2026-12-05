@@ -1,20 +1,25 @@
 export const androidApps = {
   syncspend: {
-    name: "SyncSpend",
-    shortDescription: "Daily expense log",
-    heading: "An Android expense tracker for everyday spending",
+    name: "Sync Spend",
+    shortDescription: "Automatic expense log",
+    heading: "Track spending automatically with Sync Spend",
     description:
-      "SyncSpend helps you record daily expenses, review spending patterns, and optionally sync expenses with Notion.",
+      "Logs UPI and card spends from your bank SMS automatically. Review your spending and add anything the app misses.",
     audience:
-      "For people who want a straightforward way to record expenses and review where their money goes, including people who organize their finances in Notion.",
+      "For people who want their UPI and card spends logged automatically, with a clear view of where their money goes.",
     banner: "/assets/syncspend-feature-graphic.png",
     icon: "/assets/syncspend-store-icon.png",
-    shareImage: "/assets/syncspend-feature-graphic.png",
-    shareImageWidth: 1024,
-    shareImageHeight: 500,
-    shareImageAlt: "SyncSpend feature graphic for daily expense tracking",
-    playUrl: "https://play.google.com/store/apps/details?id=com.appylab.syncspend",
+    shareImage: "/assets/syncspend-social.webp",
+    shareImageWidth: 1200,
+    shareImageHeight: 675,
+    shareImageAlt: "Sync Spend social graphic with expense tracking screens",
+    playUrl: "https://play.google.com/store/apps/details?id=com.appylab.syncspend&referrer=utm_source%3Dheykakaa%26utm_medium%3Dwebsite",
     features: [
+      {
+        title: "Auto Sync from bank SMS",
+        description:
+          "Log UPI and card spends from bank SMS automatically, then review or edit the entries in the app.",
+      },
       {
         title: "Record everyday expenses",
         description:
@@ -41,8 +46,8 @@ export const androidApps = {
           "Export expense records as a CSV file and share it with an app on your device.",
       },
     ],
-    shareTitle: "SyncSpend Expense Tracker",
-    shareDescription: "Daily expense logging, spending insights, and optional Notion sync.",
+    shareTitle: "Sync Spend Expense Tracker",
+    shareDescription: "Automatic UPI and card expense logging, spending insights, and optional Notion sync.",
   },
   synctasks: {
     name: "SyncTasks",
@@ -134,6 +139,17 @@ export const androidApps = {
     shareTitle: "Sync Focus Pomodoro Timer",
     shareDescription: "Make time for focus with a circular timer, task planner, and session history.",
   },
+} as const;
+
+export const rookoApp = {
+  name: "Rooko",
+  shortDescription: "Reels and Shorts counter",
+  description: "Rooko counts the Reels and Shorts you watch so your scrolling becomes easier to notice.",
+  image: "/assets/rook-ready.webp",
+  imageAlt: "Rook, Rooko's mascot, ready to count Reels and Shorts",
+  projectUrl: "/projects/rooko",
+  instagramUrl: "https://www.instagram.com/hey.kakaa/",
+  privacyUrl: "https://sites.google.com/view/rooko/home",
 } as const;
 
 export type AndroidAppSlug = keyof typeof androidApps;

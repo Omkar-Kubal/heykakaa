@@ -17,7 +17,7 @@ export function AndroidAppDetail({ app }: { app: AndroidApp }) {
             <p className="hk-eyebrow">Android app / HeyKakaa</p>
             <h1 id="app-title">{app.heading}</h1>
             <p>{app.description}</p>
-            <PlayStoreLink appName={app.name} className="hk-primary-button" href={app.playUrl}>
+            <PlayStoreLink appName={app.name === "Sync Spend" ? "SyncSpend" : app.name} className="hk-primary-button" href={app.playUrl}>
               Get {app.name} on Google Play <ArrowUpRight aria-hidden="true" size={16} />
             </PlayStoreLink>
           </div>

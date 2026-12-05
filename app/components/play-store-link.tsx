@@ -1,7 +1,6 @@
 "use client";
 
 import type { ReactNode } from "react";
-import { trackGooglePlayClick } from "@/lib/firebase-analytics";
 
 export function PlayStoreLink({
   appName,
@@ -26,7 +25,12 @@ export function PlayStoreLink({
       href={href}
       target="_blank"
       rel="noopener noreferrer"
-      onClick={() => trackGooglePlayClick(appName, window.location.pathname)}
+      onClick={() => {
+        const pagePath = window.location.pathname;
+        void import("@/lib/firebase-analytics").then(({ trackGooglePlayClick }) => {
+          trackGooglePlayClick(appName, pagePath);
+        });
+      }}
     >
       {children}
     </a>

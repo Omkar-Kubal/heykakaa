@@ -12,6 +12,7 @@ export function createSitemap(
     "/projects/syncspend",
     "/projects/synctasks",
     "/projects/syncfocus",
+    "/projects/rooko",
     "/build-log",
     "/guides/app-prd-srs",
     "/contact",

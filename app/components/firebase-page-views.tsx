@@ -2,9 +2,7 @@
 
 import { useEffect, useRef } from "react";
 import { usePathname } from "next/navigation";
-import { logEvent } from "firebase/analytics";
 import { createPageViewTracker } from "@/lib/page-views";
-import { getFirebaseAnalytics } from "@/lib/firebase-analytics";
 
 export function FirebasePageViews() {
   const pathname = usePathname();
@@ -12,8 +10,15 @@ export function FirebasePageViews() {
 
   if (!trackPageView.current) {
     trackPageView.current = createPageViewTracker(
-      getFirebaseAnalytics,
-      (analytics, path) => {
+      async () => {
+        const [{ getFirebaseAnalytics }, { logEvent }] = await Promise.all([
+          import("@/lib/firebase-analytics"),
+          import("firebase/analytics"),
+        ]);
+        const analytics = await getFirebaseAnalytics();
+        return analytics ? { analytics, logEvent } : null;
+      },
+      ({ analytics, logEvent }, path) => {
         logEvent(analytics, "page_view", {
           page_location: `${window.location.origin}${path}`,
           page_path: path,

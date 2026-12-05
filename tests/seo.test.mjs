@@ -7,6 +7,7 @@ test("the sitemap includes app detail pages and the practical guide", () => {
   const urls = entries.map((entry) => entry.url);
 
   assert.ok(urls.includes("https://www.heykakaa.com/projects/syncspend"));
+  assert.ok(urls.includes("https://www.heykakaa.com/projects/rooko"));
   assert.ok(urls.includes("https://www.heykakaa.com/projects/synctasks"));
   assert.ok(urls.includes("https://www.heykakaa.com/guides/app-prd-srs"));
   assert.ok(urls.includes("https://www.heykakaa.com/build-log/day-3"));

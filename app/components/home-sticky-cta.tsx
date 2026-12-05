@@ -9,22 +9,22 @@ export function HomeStickyCta() {
   const [visible, setVisible] = useState(false);
 
   useEffect(() => {
-    const hero = document.querySelector<HTMLElement>("#hero");
-    if (!hero) return;
+    const cards = document.querySelector<HTMLElement>(".hk-link-cards");
+    if (!cards) return;
     if (!("IntersectionObserver" in window)) {
-      setVisible(hero.getBoundingClientRect().bottom <= 0);
+      setVisible(cards.getBoundingClientRect().bottom <= 0);
       return;
     }
 
-    const observer = new IntersectionObserver(([entry]) => setVisible(!entry.isIntersecting), { threshold: 0.05 });
-    observer.observe(hero);
+    const observer = new IntersectionObserver(([entry]) => setVisible(entry.boundingClientRect.bottom <= 0), { threshold: 0 });
+    observer.observe(cards);
     return () => observer.disconnect();
   }, []);
 
   return (
     <aside className={`hk-mobile-sticky-cta${visible ? " is-visible" : ""}`} aria-hidden={!visible} inert={!visible}>
       <PlayStoreLink appName="SyncSpend" href={androidApps.syncspend.playUrl} className="hk-primary-button" tabIndex={visible ? 0 : -1}>
-        Get SyncSpend on Google Play <ArrowUpRight aria-hidden="true" size={16} />
+        Get Sync Spend on Google Play <ArrowUpRight aria-hidden="true" size={16} />
       </PlayStoreLink>
     </aside>
   );

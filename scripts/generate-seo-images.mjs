@@ -7,9 +7,9 @@ const root = process.cwd();
 const assets = join(root, "public", "assets");
 const apps = [
   {
-    name: "SyncSpend",
-    shortDescription: "Daily expense log",
-    caption: "Record expenses, review spending, and optionally sync with Notion.",
+    name: "Sync Spend",
+    shortDescription: "Automatic expense log",
+    caption: "Logs UPI and card spends from bank SMS automatically.",
     banner: "/assets/syncspend-banner.jpg",
     icon: "/assets/syncspend-icon.png",
     shareImage: "/assets/syncspend-social.webp",

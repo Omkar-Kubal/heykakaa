@@ -6,13 +6,13 @@ const app = androidApps.syncspend;
 const image = app.shareImage;
 
 export const metadata: Metadata = {
-  title: "SyncSpend Expense Tracker for Android | HeyKakaa",
+  title: "Sync Spend Expense Tracker for Android | HeyKakaa",
   description:
-    "Explore SyncSpend for Android: log daily expenses, review spending insights, sync with Notion, use widgets, and export records as CSV.",
+    "Explore Sync Spend for Android: automatically log UPI and card spends from bank SMS, review spending, and sync with Notion.",
   alternates: { canonical: "/projects/syncspend" },
   openGraph: {
     type: "website",
-    title: "SyncSpend Expense Tracker for Android",
+    title: "Sync Spend Expense Tracker for Android",
     description: app.shareDescription,
     url: "/projects/syncspend",
     images: [{ url: image, width: app.shareImageWidth, height: app.shareImageHeight, alt: app.shareImageAlt }],

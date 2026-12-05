@@ -27,7 +27,7 @@ export default function ContactPage() {
           <section aria-labelledby="contact-heading">
             <p className="hk-eyebrow">Instagram</p>
             <h2 id="contact-heading">Daily build updates and DMs.</h2>
-            <p>Send a message about SyncSpend, SyncTasks, or the Rooko build.</p>
+            <p>Send a message about Sync Spend, SyncTasks, or the Rooko build.</p>
             <a className="hk-primary-button" href={instagramUrl} target="_blank" rel="noopener noreferrer">
               @hey.kakaa <ArrowUpRight aria-hidden="true" size={16} />
             </a>
@@ -37,7 +37,7 @@ export default function ContactPage() {
             <h2 id="brief-heading">Rate or report on Google Play.</h2>
             <p>Reviews help other people find the apps.</p>
             <div className="hk-contact-app-links">
-              <PlayStoreLink appName="SyncSpend" href={androidApps.syncspend.playUrl}>Open SyncSpend <ArrowUpRight aria-hidden="true" size={15} /></PlayStoreLink>
+              <PlayStoreLink appName="SyncSpend" href={androidApps.syncspend.playUrl}>Open Sync Spend <ArrowUpRight aria-hidden="true" size={15} /></PlayStoreLink>
               <PlayStoreLink appName="SyncTasks" href={androidApps.synctasks.playUrl}>Open SyncTasks <ArrowUpRight aria-hidden="true" size={15} /></PlayStoreLink>
               <PlayStoreLink appName="Sync Focus" href={androidApps.syncfocus.playUrl}>Open Sync Focus <ArrowUpRight aria-hidden="true" size={15} /></PlayStoreLink>
             </div>

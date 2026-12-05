@@ -5,6 +5,7 @@ import matter from "gray-matter";
 
 export function getBuildLogRedirects(dayOneContentExists: boolean) {
   return [
+    { source: "/rooko", destination: "/projects/rooko", permanent: true },
     ...(!dayOneContentExists ? [
       { source: "/build-log/day-1", destination: "/build-log/introduction", permanent: false },
       { source: "/day-1", destination: "/build-log/introduction", permanent: false },

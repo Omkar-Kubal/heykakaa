@@ -9,15 +9,15 @@ import { PlayStoreLink } from "./components/play-store-link";
 import { HomeStickyCta } from "./components/home-sticky-cta";
 import { CountUpNumber } from "./components/count-up-number";
 import { TestimonialIllustration } from "./components/testimonial-illustration";
-import { androidApps } from "@/lib/android-apps";
+import { androidApps, rookoApp } from "@/lib/android-apps";
 
-const featuredApps = [androidApps.syncspend, androidApps.synctasks];
+const featuredApps = [androidApps.synctasks];
 
 const milestones = [
   {
     date: "August 2026",
     title: "Make the numbers clearer",
-    story: "I refined SyncSpend's monthly view and simplified its scope so the essentials were easier to see.",
+    story: "I refined Sync Spend's monthly view and simplified its scope so the essentials were easier to see.",
   },
   {
     date: "September 2026",
@@ -27,7 +27,7 @@ const milestones = [
   {
     date: "October 2026",
     title: "Keep refining",
-    story: "SyncSpend grew with more ways to organize spending, clearer analytics, and account-aware backups.",
+    story: "Sync Spend grew with more ways to organize spending, clearer analytics, and account-aware backups.",
   },
   {
     date: "Late October 2026",
@@ -37,8 +37,8 @@ const milestones = [
 ] as const;
 
 export const metadata: Metadata = {
-  title: "HeyKakaa – Android Apps for Spending, Tasks & Focus",
-  description: "Simple Android apps for spending, tasks, and focus. Meet Kaka and follow the Rooko build log.",
+  title: "HeyKakaa – Rooko and Sync Spend",
+  description: "Meet Kaka, follow the Rooko build, and try Sync Spend's automatic UPI and card expense logging.",
   alternates: { canonical: "/" },
 };
 
@@ -49,15 +49,35 @@ export default function Home() {
         <SiteHeader active="home" />
         <Hero
           eyebrow="Indie Android developer"
-          title="Simple Android apps for spending, tasks and focus."
-          subtitle="Hey, I’m Kaka. I build free Android apps and share every day of the next one, Rooko, in public."
-          ctaLabel="Get SyncSpend on Google Play"
-          ctaHref={androidApps.syncspend.playUrl}
-          ctaAppName="SyncSpend"
-          secondaryCtaLabel="Follow the Rooko build"
-          secondaryCtaHref="/build-log"
+          title="Simple Android apps for everyday life."
+          subtitle="Hey, I’m Kaka. I build useful apps and share the process in public."
+          ctaLabel="Explore my apps"
+          ctaHref="#featured-apps"
         />
       </div>
+
+      <section className="hk-link-cards" id="featured-apps" aria-label="Featured apps">
+        <article className="hk-link-card">
+          <div className="hk-link-card-copy">
+            <p className="hk-eyebrow">Coming soon · App #11</p>
+            <h2>Rooko</h2>
+            <p>Counts the Reels and Shorts you watch.</p>
+            <a className="hk-primary-button" href={rookoApp.instagramUrl} target="_blank" rel="noopener noreferrer">Comment FIRST on Instagram <ArrowUpRight aria-hidden="true" size={15} /></a>
+            <Link href="/projects/rooko">See how it works <ArrowUpRight aria-hidden="true" size={14} /></Link>
+          </div>
+          <Image src={rookoApp.image} alt="" width={160} height={160} priority unoptimized sizes="(max-width: 767px) 96px, 160px" />
+        </article>
+        <article className="hk-link-card">
+          <div className="hk-link-card-copy">
+            <p className="hk-eyebrow">Available on Google Play</p>
+            <h2>Sync Spend</h2>
+            <p>Logs UPI and card spends from your bank SMS automatically.</p>
+            <PlayStoreLink appName="SyncSpend" href={androidApps.syncspend.playUrl} className="hk-primary-button">Get Sync Spend <ArrowUpRight aria-hidden="true" size={15} /></PlayStoreLink>
+            <Link href="/projects/syncspend">Learn more <ArrowUpRight aria-hidden="true" size={14} /></Link>
+          </div>
+          <Image src={androidApps.syncspend.icon} alt="" width={96} height={96} sizes="96px" />
+        </article>
+      </section>
 
       <section className="hk-home-trust-strip" aria-label="HeyKakaa at a glance">
         <div className="hk-home-trust-item">
@@ -78,8 +98,8 @@ export default function Home() {
 
       <section className="hk-section hk-home-apps-section" aria-labelledby="home-apps-title">
         <div className="hk-home-section-intro">
-          <p className="hk-eyebrow">My apps</p>
-          <h2 className="hk-section-heading" id="home-apps-title">Pick the one that fits your day.</h2>
+          <p className="hk-eyebrow">More apps</p>
+          <h2 className="hk-section-heading" id="home-apps-title">Plan your day and make time to focus.</h2>
         </div>
         <div className="hk-home-app-grid">
           {featuredApps.map((app) => (
@@ -127,19 +147,19 @@ export default function Home() {
 
       <section className="hk-section hk-home-testimonials" aria-labelledby="home-testimonials-title">
         <div className="hk-home-section-intro">
-          <p className="hk-eyebrow">From SyncSpend users</p>
+          <p className="hk-eyebrow">From Sync Spend users</p>
           <h2 className="hk-section-heading" id="home-testimonials-title">A few kind words.</h2>
         </div>
         <div className="hk-home-testimonial-grid">
           <figure className="hk-home-testimonial">
             <TestimonialIllustration variant="rohith" />
             <blockquote>“Hey, your product is very nice!”</blockquote>
-            <figcaption><strong>Rohith</strong><span>SyncSpend user</span></figcaption>
+            <figcaption><strong>Rohith</strong><span>Sync Spend user</span></figcaption>
           </figure>
           <figure className="hk-home-testimonial">
             <TestimonialIllustration variant="arjun" />
             <blockquote>“I have been using the Sync Spend app and really find it useful.”</blockquote>
-            <figcaption><strong>Arjun</strong><span>SyncSpend user</span></figcaption>
+            <figcaption><strong>Arjun</strong><span>Sync Spend user</span></figcaption>
           </figure>
         </div>
       </section>
@@ -196,7 +216,7 @@ export default function Home() {
           <p>Pick an app for your day, or follow App #11 as it takes shape.</p>
         </div>
         <div className="hk-bottom-cta-actions">
-          <PlayStoreLink appName="SyncSpend" href={androidApps.syncspend.playUrl} className="hk-primary-button">Get SyncSpend <ArrowUpRight aria-hidden="true" size={15} /></PlayStoreLink>
+          <PlayStoreLink appName="SyncSpend" href={androidApps.syncspend.playUrl} className="hk-primary-button">Get Sync Spend <ArrowUpRight aria-hidden="true" size={15} /></PlayStoreLink>
           <PlayStoreLink appName="SyncTasks" href={androidApps.synctasks.playUrl} className="hk-outline-button">Get SyncTasks <ArrowUpRight aria-hidden="true" size={15} /></PlayStoreLink>
         </div>
       </section>

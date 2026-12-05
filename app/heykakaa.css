@@ -13,12 +13,31 @@ a:focus-visible, button:focus-visible, input:focus-visible { outline: 2px solid 
 .hk-outline-button, .hk-primary-button, .hk-small-button { display: inline-flex; align-items: center; justify-content: center; gap: 7px; min-height: 36px; padding: 0 13px; border-radius: 8px; font-size: 14px; font-weight: 600; white-space: nowrap; transition: background .18s, transform .18s; }
 .hk-outline-button { border: 1px solid #ffffff24; background: #171717; color: #fafafa; }
 .hk-outline-button:hover, .hk-small-button:hover { background: #262626; }
-.hk-primary-button { background: #3080ff; color: #fff; }
-.hk-primary-button:hover { background: #2672ed; }
+.hk-primary-button { background: #1769d2; color: #fff; }
+.hk-primary-button:hover { background: #1258b3; }
 .hk-small-button { border: 1px solid #ffffff1a; background: #171717; color: #fafafa; min-height: 30px; padding: 0 11px; font-size: 12px; }
 .hk-mobile-menu { display: none; }
 
 .hk-home-top { position: relative; }
+.hk-link-cards { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; max-width: 1280px; margin: 0 auto; padding: 48px 64px 38px; }
+.hk-link-card { display: flex; justify-content: space-between; align-items: center; gap: 14px; min-width: 0; padding: 25px; border: 1px solid #ffffff26; border-radius: 16px; background: #111; }
+.hk-link-card-copy { min-width: 0; }
+.hk-link-card h2 { margin: 8px 0; font-size: clamp(25px, 3vw, 36px); line-height: 1.1; letter-spacing: -.04em; }
+.hk-link-card-copy > p:not(.hk-eyebrow) { margin: 0 0 18px; color: #bdbdbd; font-size: 14px; line-height: 1.45; }
+.hk-link-card-copy > a:not(.hk-primary-button) { display: inline-flex; align-items: center; gap: 4px; margin: 12px 0 0 14px; color: #9bc0ff; font-size: 13px; }
+.hk-link-card > img { flex: none; max-width: 28%; height: auto; object-fit: contain; }
+.hk-rooko-hero { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(200px, .8fr); align-items: center; gap: 30px; padding: 30px 0 70px; }
+.hk-rooko-hero h1 { max-width: 780px; margin: 14px 0; font-size: clamp(42px, 5.5vw, 76px); line-height: 1.04; letter-spacing: -.055em; text-wrap: balance; }
+.hk-rooko-hero p:not(.hk-eyebrow) { color: #bdbdbd; font-size: 18px; line-height: 1.5; }
+.hk-rooko-hero > img { width: 100%; height: auto; max-height: 470px; object-fit: contain; }
+.hk-rooko-hero-actions { display: flex; flex-wrap: wrap; gap: 10px; margin: 25px 0 15px; }
+.hk-rooko-hero .hk-rooko-price { font-size: 14px !important; }
+.hk-rooko-facts { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+.hk-rooko-facts article { padding: 24px; border: 1px solid #ffffff26; border-radius: 12px; background: #111; }
+.hk-rooko-facts h2 { margin: 0 0 10px; font-size: 21px; }
+.hk-rooko-facts p { margin: 0; color: #bdbdbd; line-height: 1.55; }
+.hk-rooko-privacy { margin: 26px 0 0; color: #a1a1a1; font-size: 14px; }
+.hk-rooko-privacy a { display: inline-flex; align-items: center; gap: 3px; color: #9bc0ff; }
 .hk-center-hero { position: relative; isolation: isolate; display: flex; justify-content: flex-start; align-items: center; min-height: 100svh; padding: clamp(156px, 23vh, 220px) 24px 150px; overflow: hidden; border-radius: 0 0 12px 12px; background: linear-gradient(to bottom, #000 0%, #000 30%, #151616 65%, #898e8e 100%); text-align: center; }
 .hk-center-hero::after { content: ""; position: absolute; z-index: 1; inset: auto 0 0; height: 120px; background: linear-gradient(to bottom, transparent, #0a0a0a); pointer-events: none; }
 .hk-center-hero-grid { position: absolute; z-index: 0; inset: 0 0 auto; height: 600px; opacity: .8; background-image: linear-gradient(to right, #333 1px, transparent 1px), linear-gradient(to bottom, #333 1px, transparent 1px); background-size: 96px 80px; -webkit-mask-image: radial-gradient(ellipse 80% 50% at 50% 0%, #000 70%, transparent 110%); mask-image: radial-gradient(ellipse 80% 50% at 50% 0%, #000 70%, transparent 110%); pointer-events: none; }
@@ -150,6 +169,16 @@ a:focus-visible, button:focus-visible, input:focus-visible { outline: 2px solid 
 .hk-contact-grid dd { margin: 6px 0 0; }
 
 @media (max-width: 767px) {
+  .hk-link-cards { grid-template-columns: 1fr; gap: 10px; padding: 32px 16px 20px; }
+  .hk-link-card { min-height: 170px; padding: 16px; }
+  .hk-link-card h2 { font-size: 25px; }
+  .hk-link-card-copy > p:not(.hk-eyebrow) { margin-bottom: 12px; font-size: 13px; }
+  .hk-link-card .hk-primary-button { min-height: 40px; padding: 0 12px; font-size: 13px; }
+  .hk-link-card-copy > a:not(.hk-primary-button) { margin: 7px 0 0 0; }
+  .hk-link-card > img { width: 78px; max-width: 25%; }
+  .hk-rooko-hero { grid-template-columns: 1fr; gap: 0; padding: 20px 0 35px; }
+  .hk-rooko-hero > img { max-width: 250px; justify-self: center; }
+  .hk-rooko-facts { grid-template-columns: 1fr; }
   .hk-header { inset: 16px 0 auto; padding: 0 20px; }
   .hk-header-inner { grid-template-columns: 1fr auto; }
   .hk-nav, .hk-header-right { display: none; }

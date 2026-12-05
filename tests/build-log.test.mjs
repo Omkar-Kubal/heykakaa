@@ -205,6 +205,10 @@ test("legacy introduction URLs redirect temporarily until Day 01 content exists"
   assert.ok(whenDayOneExists.some((redirect) => redirect.source === "/day-:day(\\d+)" && redirect.destination === "/build-log/day-:day"));
 });
 
+test("the short Rooko URL redirects to its project page", () => {
+  assert.ok(getBuildLogRedirects(true).some((redirect) => redirect.source === "/rooko" && redirect.destination === "/projects/rooko"));
+});
+
 test("a drafted Day 01 keeps the short URL on the published Introduction", () => {
   const dir = mkdtempSync(join(tmpdir(), "heykakaa-log-"));
   try {
