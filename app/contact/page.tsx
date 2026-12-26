@@ -1,7 +1,5 @@
 import type { Metadata } from "next";
 import { ArrowUpRight } from "lucide-react";
-import { SiteHeader } from "../components/site-header";
-import { SiteFooter } from "../components/site-footer";
 import { PlayStoreLink } from "../components/play-store-link";
 import { androidApps } from "@/lib/android-apps";
 import { ContactForm } from "./contact-form";
@@ -16,8 +14,6 @@ export const metadata: Metadata = {
 
 export default function ContactPage() {
   return (
-    <div className="relative min-h-svh">
-      <SiteHeader active="contact" />
       <main className="hk-page hk-contact-page" id="main-content">
         <div className="hk-contact-intro">
           <p className="hk-eyebrow">Contact</p>
@@ -28,8 +24,8 @@ export default function ContactPage() {
         <div className="hk-contact-grid">
           <section aria-labelledby="contact-heading">
             <p className="hk-eyebrow">Instagram</p>
-            <h2 id="contact-heading">Daily build updates and DMs.</h2>
-            <p>Send a message about SyncSpend, SyncTasks, or the Rooko build.</p>
+            <h2 id="contact-heading">DMs are open.</h2>
+            <p>Send a message about any app or the build series.</p>
             <a className="hk-primary-button" href={instagramUrl} target="_blank" rel="noopener noreferrer">
               @hey.kakaa <ArrowUpRight aria-hidden="true" size={16} />
             </a>
@@ -39,9 +35,7 @@ export default function ContactPage() {
             <h2 id="brief-heading">Rate or report on Google Play.</h2>
             <p>Reviews help other people find the apps.</p>
             <div className="hk-contact-app-links">
-              <PlayStoreLink appName="SyncSpend" placement="contact_app_links" href={androidApps.syncspend.playUrl}>Open SyncSpend <ArrowUpRight aria-hidden="true" size={15} /></PlayStoreLink>
-              <PlayStoreLink appName="SyncTasks" placement="contact_app_links" href={androidApps.synctasks.playUrl}>Open SyncTasks <ArrowUpRight aria-hidden="true" size={15} /></PlayStoreLink>
-              <PlayStoreLink appName="Sync Focus" placement="contact_app_links" href={androidApps.syncfocus.playUrl}>Open Sync Focus <ArrowUpRight aria-hidden="true" size={15} /></PlayStoreLink>
+              {androidApps.map((app) => app.playUrl && <PlayStoreLink key={app.id} appName={app.name} placement="contact_app_links" href={app.playUrl}>Open {app.name} <ArrowUpRight aria-hidden="true" size={15} /></PlayStoreLink>)}
             </div>
           </section>
           <section className="hk-contact-guidance" aria-labelledby="brief-heading-guidance">
@@ -54,7 +48,5 @@ export default function ContactPage() {
           </section>
         </div>
       </main>
-      <SiteFooter />
-    </div>
   );
 }

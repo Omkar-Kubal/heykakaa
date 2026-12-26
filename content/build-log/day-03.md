@@ -2,7 +2,7 @@
 day: 3
 series: "Documenting the process"
 title: "Turning an Android App Idea into a PRD and SRS"
-date: 2026-11-15
+date: 2026-11-16
 summary: >-
   I used a narrated Android app idea to draft a PRD and SRS, then kept the proposals and open questions visible for review.
 reel_url: "https://www.instagram.com/p/Dfzn24bqNIg/"

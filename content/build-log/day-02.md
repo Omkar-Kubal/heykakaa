@@ -2,7 +2,7 @@
 day: 2
 series: "Documenting the process"
 title: "Building a Website for an App Build Log"
-date: 2026-11-14
+date: 2026-11-15
 summary: >-
   I launched HeyKakaa.com as a home for the App #11 build log, where each Android app update can link to a fuller account of the work.
 reel_url: "https://www.instagram.com/p/DfxCyAAqwpV/"

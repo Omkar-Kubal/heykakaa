@@ -2,7 +2,7 @@
 day: 1
 series: "Documenting the process"
 title: "Starting an Android Screen Time App: Defining the Problem"
-date: 2026-11-13
+date: 2026-11-14
 summary: >-
   I’m exploring an Android app idea for noticing short-form video habits without guilt, and listing the questions to research before deciding what to build.
 reel_url: "https://www.instagram.com/p/DfuWSB5qeSn/"

@@ -1,6 +1,4 @@
 import type { Metadata } from "next";
-import { SiteHeader } from "../components/site-header";
-import { SiteFooter } from "../components/site-footer";
 
 export const metadata: Metadata = {
   title: "Terms of Use | HeyKakaa",
@@ -10,13 +8,11 @@ export const metadata: Metadata = {
 
 export default function TermsPage() {
   return (
-    <div className="relative min-h-svh">
-      <SiteHeader />
       <main className="hk-page hk-legal-page" id="main-content">
         <article>
           <p className="hk-eyebrow">HeyKakaa</p>
           <h1>Terms of use</h1>
-          <p className="hk-legal-updated">Last updated 23 November 2026</p>
+          <p className="hk-legal-updated">Last updated 26 December 2026</p>
           <p>
             These terms apply to the heykakaa.com website and its written, visual, and downloadable website content.
             Separate terms may apply to an Android app or a third-party service linked from this site.
@@ -63,12 +59,7 @@ export default function TermsPage() {
           <p>
             Questions about these terms can be sent to <a href="mailto:omkarkubal@protonmail.com">omkarkubal@protonmail.com</a>.
           </p>
-          <p className="hk-legal-callout">
-            This page is a working draft. Review the final terms for your circumstances before publishing.
-          </p>
         </article>
       </main>
-      <SiteFooter />
-    </div>
   );
 }

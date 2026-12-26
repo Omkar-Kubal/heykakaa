@@ -1,15 +1,13 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { ArrowLeft, ArrowUpRight } from "lucide-react";
-import { SiteHeader } from "../../components/site-header";
-import { SiteFooter } from "../../components/site-footer";
 import { JsonLd } from "../../components/json-ld";
 
 const title = "How to Write a PRD and SRS for an Android App";
 const description =
   "Learn how a product requirements document and software requirements specification work together, with reusable outlines and an Android app example.";
 const canonicalPath = "/guides/app-prd-srs";
-const image = "/assets/guide-app-prd-srs-og.webp";
+const image = canonicalPath + "/opengraph-image";
 const publishedAt = "2026-11-22T00:00:00+05:30";
 
 export const metadata: Metadata = {
@@ -23,9 +21,8 @@ export const metadata: Metadata = {
     url: canonicalPath,
     publishedTime: publishedAt,
     authors: ["https://www.heykakaa.com/"],
-    images: [{ url: image, width: 1200, height: 675, alt: "Kaka explaining product requirements for an Android app" }],
   },
-  twitter: { card: "summary_large_image", images: [image] },
+  twitter: { card: "summary_large_image" },
 };
 
 const articleStructuredData = {
@@ -45,10 +42,8 @@ const articleStructuredData = {
 
 export default function AppPrdSrsGuidePage() {
   return (
-    <div className="relative min-h-svh">
-      <SiteHeader active="build-log" />
       <main className="hk-article-page hk-guide-page" id="main-content">
-        <Link className="hk-article-back" href="/build-log"><ArrowLeft aria-hidden="true" size={17} /> App #11 Build Log</Link>
+        <Link className="hk-article-back" href="/build-log"><ArrowLeft aria-hidden="true" size={17} /> Build series</Link>
         <article>
           <header className="hk-article-header hk-guide-header">
             <div className="hk-article-header-content">
@@ -110,7 +105,5 @@ export default function AppPrdSrsGuidePage() {
         </article>
         <JsonLd data={articleStructuredData} />
       </main>
-      <SiteFooter />
-    </div>
   );
 }

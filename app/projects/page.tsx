@@ -1,100 +1,43 @@
 import type { Metadata } from "next";
-import Link from "next/link";
 import Image from "next/image";
-import { ArrowUpRight } from "lucide-react";
-import { SiteHeader } from "../components/site-header";
-import { SiteFooter } from "../components/site-footer";
-import { PlayStoreLink } from "../components/play-store-link";
 import { androidApps } from "@/lib/android-apps";
+import { JsonLd } from "../components/json-ld";
+import { TransitionLink } from "../components/transition-link";
 
-const availableApps = [androidApps.syncspend, androidApps.synctasks];
+const title = "Android Apps by Kaka: Expenses, Tasks, Focus | HeyKakaa";
+const description = "Six useful Android apps by one indie developer: an expense tracker, a to do list, a Reels counter, a nagging reminder, a Pomodoro timer and a slingshot game.";
 
 export const metadata: Metadata = {
-  title: "Android Apps by HeyKakaa – SyncSpend, SyncTasks & Focus",
-  description: "Free Android apps for everyday spending, planning, and focus, built by one independent developer.",
+  title,
+  description,
   alternates: { canonical: "/projects" },
+  openGraph: { type: "website", siteName: "HeyKakaa", title, description, url: "/projects" },
+  twitter: { card: "summary_large_image" },
+};
+
+const structuredData = {
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  name: "Android apps by Kaka",
+  itemListElement: androidApps.map((app, index) => ({ "@type": "ListItem", position: index + 1, name: app.name, url: `https://www.heykakaa.com/projects/${app.slug}` })),
 };
 
 export default function ProjectsPage() {
   return (
-    <div className="relative min-h-svh">
-      <SiteHeader active="projects" />
-      <main className="hk-page" id="main-content">
-        <section className="hk-page-intro" aria-labelledby="projects-title">
-          <div>
-            <p className="hk-eyebrow">Projects</p>
-            <h1 id="projects-title">Three apps. One developer. No clutter.</h1>
-          </div>
-          <p>Free Android apps for everyday spending, planning, and focus.</p>
-        </section>
-
-        <section className="hk-project-rows" aria-label="Android apps">
-          {availableApps.map((app, index) => (
-            <article className={`hk-project-row${index % 2 ? " hk-project-row--reverse" : ""}`} key={app.name}>
-              <div className="hk-project-copy">
-                <p className="hk-eyebrow">Android app · {app.shortDescription}</p>
-                <h2>{app.name}</h2>
-                <p>{app.description}</p>
-                <ul className="hk-project-tags" aria-label={`${app.name} features`}>
-                  {(app.name === "SyncSpend" ? ["Monthly view", "Analytics", "Backups"] : ["Today", "Upcoming", "Lists"]).map((feature) => <li key={feature}>{feature}</li>)}
-                </ul>
-                <div className="hk-project-actions">
-                  <PlayStoreLink appName={app.name} placement="projects_app_row" className="hk-primary-button" href={app.playUrl}>Get on Google Play <ArrowUpRight aria-hidden="true" size={15} /></PlayStoreLink>
-                  <Link className="hk-outline-button" href={`/projects/${app.name.toLowerCase()}`}>Learn more about {app.name} <ArrowUpRight aria-hidden="true" size={15} /></Link>
-                </div>
-              </div>
-              <Link className="hk-project-visual" href={`/projects/${app.name.toLowerCase()}`} aria-label={`View ${app.name} details`}>
-                <Image src={app.shareImage} alt={app.shareImageAlt} width={app.shareImageWidth} height={app.shareImageHeight} sizes="(max-width: 767px) 100vw, 52vw" />
-              </Link>
-            </article>
-          ))}
-
-          <article className="hk-project-row hk-project-row--focus" id="sync-focus">
-            <div className="hk-project-copy">
-              <p className="hk-eyebrow">Android app · {androidApps.syncfocus.shortDescription}</p>
-              <h2>Sync Focus</h2>
-              <p>{androidApps.syncfocus.description}</p>
-              <ul className="hk-project-tags" aria-label="Sync Focus features"><li>Timer ring</li><li>Task planning</li><li>Progress</li></ul>
-              <div className="hk-project-actions">
-                <PlayStoreLink appName="Sync Focus" placement="projects_app_row" className="hk-primary-button" href={androidApps.syncfocus.playUrl}>Get on Google Play <ArrowUpRight aria-hidden="true" size={15} /></PlayStoreLink>
-                <Link className="hk-outline-button" href="/projects/syncfocus">Learn more about Sync Focus <ArrowUpRight aria-hidden="true" size={15} /></Link>
-              </div>
-            </div>
-            <Link className="hk-project-visual" href="/projects/syncfocus" aria-label="View Sync Focus details">
-              <Image src={androidApps.syncfocus.banner} alt={androidApps.syncfocus.shareImageAlt} width={androidApps.syncfocus.shareImageWidth} height={androidApps.syncfocus.shareImageHeight} sizes="(max-width: 767px) 100vw, 52vw" />
-            </Link>
-          </article>
-
-          <aside className="hk-next-project">
-            <div>
-              <p className="hk-eyebrow">Coming next · App #11</p>
-              <h2>Rooko</h2>
-              <p>Built in public. Follow every day of the build.</p>
-            </div>
-            <Link href="/build-log" className="hk-outline-button">Read the Build Log <ArrowUpRight aria-hidden="true" size={15} /></Link>
-          </aside>
-        </section>
-
-        <section className="hk-project-fit" aria-labelledby="project-fit-title">
-          <p className="hk-eyebrow">Which app?</p>
-          <h2 id="project-fit-title">Find your fit.</h2>
-          <div className="hk-project-fit-grid">
-            <Link href="/projects/syncspend"><span>I want to track money</span><strong>SyncSpend</strong><ArrowUpRight aria-hidden="true" size={16} /></Link>
-            <Link href="/projects/synctasks"><span>I want to plan my day</span><strong>SyncTasks</strong><ArrowUpRight aria-hidden="true" size={16} /></Link>
-            <Link href="#sync-focus"><span>I want to focus</span><strong>Sync Focus</strong><ArrowUpRight aria-hidden="true" size={16} /></Link>
-          </div>
-        </section>
-
-        <section className="hk-bottom-cta hk-project-cta" aria-labelledby="project-enquiry">
-          <div>
-            <p className="hk-eyebrow">Made by HeyKakaa</p>
-            <h2 id="project-enquiry">Have a thought to share?</h2>
-            <p>Feedback, questions, and ideas are welcome.</p>
-          </div>
-          <Link className="hk-primary-button" href="/contact">Get in touch <ArrowUpRight aria-hidden="true" size={16} /></Link>
-        </section>
-      </main>
-      <SiteFooter />
-    </div>
+    <main className="wrap page" id="main-content">
+      <h1 className="big page-title up">Six Android apps. <span className="mark">One job each.</span></h1>
+      <p className="page-lead soft up d1">Find the sentence that sounds like you.</p>
+      <div className="rows">
+        {androidApps.map((app) => (
+          <TransitionLink className={`need t-${app.id}`} href={`/projects/${app.slug}`} app={app} key={app.id} data-rv>
+            <Image className="icon" data-icon src={app.icon} alt="" width={84} height={84} />
+            <span className="q">{app.need}</span>
+            <span className="m"><b>{app.name}</b> {app.tag}</span>
+            <Image className="peek" src={app.fan[0]} alt="" width={540} height={960} sizes="150px" />
+          </TransitionLink>
+        ))}
+      </div>
+      <JsonLd data={structuredData} />
+    </main>
   );
 }

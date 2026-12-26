@@ -35,7 +35,7 @@ test("reading progress tracks the article and stays between zero and one hundred
 });
 
 test("article reveal styles print every section visibly", () => {
-  const stylesheet = readFileSync(fileURLToPath(new URL("../app/heykakaa.css", import.meta.url)), "utf8");
+  const stylesheet = readFileSync(fileURLToPath(new URL("../app/site.css", import.meta.url)), "utf8");
   assert.match(stylesheet, /@media\s+print[\s\S]*\.hk-article-reveal[^{}]*\{[^}]*opacity:\s*1/s);
   assert.match(stylesheet, /@media\s+print[\s\S]*\.hk-article-reveal[^{}]*\{[^}]*transform:\s*none/s);
 });

@@ -2,7 +2,7 @@
 day: 4
 series: "Documenting the process"
 title: "Choosing Colors, Type, and Icons for a Flutter App"
-date: 2026-11-16
+date: 2026-11-17
 summary: >-
   I chose the shared visual direction for App #11: monochrome colors, Google Sans typography, and a consistent Hugeicons style for the Flutter interface.
 reel_url: "https://www.instagram.com/p/Df2OPsNK6DC/"

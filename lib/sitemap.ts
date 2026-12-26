@@ -1,4 +1,5 @@
 import type { MetadataRoute } from "next";
+import { androidApps } from "./android-apps.ts";
 import type { BuildLogEntry } from "./build-log";
 
 const baseUrl = "https://www.heykakaa.com";
@@ -9,12 +10,10 @@ export function createSitemap(
   const pages = [
     "",
     "/projects",
-    "/projects/syncspend",
-    "/projects/synctasks",
-    "/projects/syncfocus",
+    ...androidApps.map((app) => `/projects/${app.slug}`),
     "/build-log",
-    "/roadmap",
     "/guides/app-prd-srs",
+    "/about",
     "/contact",
     "/privacy",
     "/terms",

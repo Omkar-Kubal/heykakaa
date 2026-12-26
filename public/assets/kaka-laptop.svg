@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 620" width="520" height="620">
+  <!-- Kaka seated at an open laptop, flat monochrome with transparent background. -->
+  <ellipse cx="275" cy="586" rx="214" ry="18" fill="#000" opacity=".12"/>
+  <g stroke="#111" stroke-width="6" stroke-linejoin="round">
+    <path d="M165 409 Q194 386 248 407 L316 500 L274 523 L190 466 Z" fill="#fff"/>
+    <path d="M235 427 Q284 393 328 426 L394 498 L361 526 L270 470 Z" fill="#fff"/>
+  </g>
+  <ellipse cx="276" cy="526" rx="42" ry="18" fill="#111"/>
+  <ellipse cx="377" cy="529" rx="45" ry="18" fill="#111"/>
+  <path d="M158 270 Q163 226 211 218 L318 220 Q362 228 372 277 L354 437 Q267 472 167 430 Z" fill="#111"/>
+  <g stroke="#111" stroke-width="6" stroke-linejoin="round">
+    <path d="M246 207 L277 207 L278 234 L246 234 Z" fill="#fff"/>
+    <circle cx="262" cy="147" r="66" fill="#fff"/>
+  </g>
+  <path d="M196 150 Q187 72 262 74 Q332 77 328 148 Q308 111 258 108 Q211 110 196 150 Z" fill="#111"/>
+  <circle cx="239" cy="153" r="5.5" fill="#111"/>
+  <circle cx="281" cy="153" r="5.5" fill="#111"/>
+  <path d="M242 178 Q260 194 280 176" fill="none" stroke="#111" stroke-width="5" stroke-linecap="round"/>
+  <path d="M176 275 Q136 345 187 382 L250 393" fill="none" stroke="#111" stroke-width="44" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M351 277 Q390 349 352 390 L312 402" fill="none" stroke="#111" stroke-width="44" stroke-linecap="round" stroke-linejoin="round"/>
+  <g stroke="#111" stroke-width="6" stroke-linejoin="round">
+    <path d="M245 387 Q261 374 278 385 L290 404 L255 416 Z" fill="#fff"/>
+    <path d="M306 386 Q325 378 340 392 L335 413 L300 411 Z" fill="#fff"/>
+    <path d="M171 326 L407 312 L441 462 L189 481 Z" fill="#111"/>
+    <path d="M188 338 L397 326 L426 451 L204 467 Z" fill="#fff"/>
+    <path d="M185 478 L443 459 L480 487 L225 512 Z" fill="#111"/>
+    <path d="M205 481 L437 465 L460 483 L227 503 Z" fill="#fff"/>
+  </g>
+  <g fill="#111">
+    <circle cx="313" cy="401" r="14"/>
+    <rect x="252" y="481" width="94" height="5" rx="2" transform="rotate(-4 252 481)"/>
+  </g>
+</svg>

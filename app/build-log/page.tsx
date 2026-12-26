@@ -1,63 +1,42 @@
 import type { Metadata } from "next";
-import Link from "next/link";
-import { ArrowUpRight } from "lucide-react";
-import { getNextDayNumber, listTimelineEntries } from "@/lib/build-log";
-import { SiteHeader } from "../components/site-header";
-import { SiteFooter } from "../components/site-footer";
-import { BuildLogEntries } from "./build-log-entries";
+import { seriesVideos } from "@/lib/series";
+import { JsonLd } from "../components/json-ld";
+import { SeriesGrid } from "../components/reels";
+import { TransitionLink } from "../components/transition-link";
+
+const title = "How to Make an Android App with AI, Day by Day | HeyKakaa";
+const description = "Watch an Android app get made with AI in fifteen short videos: the idea, the PRD, the wireframes, the build and the Google Play launch of Rooko.";
 
 export const metadata: Metadata = {
-  title: "Rooko Build Log | HeyKakaa",
-  description: "Follow App #11 as I build Rooko, an Android app that makes time on Reels and Shorts easier to notice.",
+  title,
+  description,
   alternates: { canonical: "/build-log" },
-  openGraph: {
-    type: "website",
-    title: "Rooko Android Build Log | HeyKakaa",
-    description: "Follow the daily story of researching and building Rooko, from idea through design and development.",
-    url: "/build-log",
-    images: [{ url: "/assets/build-log-introduction-og.webp", width: 1200, height: 675, alt: "Kaka documenting an Android app build" }],
-  },
-  twitter: { card: "summary_large_image", images: ["/assets/build-log-introduction-og.webp"] },
+  openGraph: { type: "website", siteName: "HeyKakaa", title, description, url: "/build-log" },
+  twitter: { card: "summary_large_image" },
+};
+
+const structuredData = {
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  name: "The Rooko build series",
+  itemListElement: seriesVideos.map((video, index) => ({ "@type": "ListItem", position: index + 1, name: video.title, url: `https://www.heykakaa.com/build-log/${video.slug}` })),
 };
 
 export default function BuildLogPage() {
-  const entries = listTimelineEntries();
-  const nextDay = getNextDayNumber(entries);
-
   return (
-    <div className="hk-log-surface">
-      <SiteHeader active="build-log" />
-      <main className="hk-log-page" id="main-content">
-        <div className="hk-log-intro">
-          <p className="hk-log-eyebrow">Building in public / Android</p>
-          <h1>Rooko Build Log</h1>
-          <p>App #11: an Android app that makes time on Reels and Shorts easier to notice. One day at a time.</p>
-          <div className="hk-build-intro-actions">
-            <a className="hk-primary-button" href="https://www.instagram.com/hey.kakaa/" target="_blank" rel="noopener noreferrer">Follow on Instagram <ArrowUpRight aria-hidden="true" size={16} /></a>
-          </div>
-          <p className="hk-log-featured-guide">
-            <strong>Want a repeatable planning process?</strong>{" "}
-            <Link href="/guides/app-prd-srs">Read my PRD and SRS guide <ArrowUpRight aria-hidden="true" size={16} /></Link>
-          </p>
-        </div>
-
-        <div className="hk-build-layout">
-          <BuildLogEntries entries={entries} nextDay={nextDay} />
-          <aside className="hk-build-rooko-card" aria-labelledby="build-rooko-title">
-            <p className="hk-eyebrow">About Rooko</p>
-            <h2 id="build-rooko-title">Awareness without guilt.</h2>
-            <p>Follow the work as App #11 moves from the problem to its first release.</p>
-            <ol className="hk-rooko-phases" aria-label="Rooko build phases">
-              <li className="is-done"><span aria-hidden="true">✓</span> Problem</li>
-              <li className="is-done"><span aria-hidden="true">✓</span> PRD &amp; SRS</li>
-              <li className="is-done"><span aria-hidden="true">✓</span> Design kit</li>
-              <li className="is-current"><span className="hk-rooko-phase-dot" aria-hidden="true" /> Screens</li>
-            </ol>
-            <Link href="/roadmap" className="hk-outline-button">See the full roadmap <ArrowUpRight aria-hidden="true" size={15} /></Link>
-          </aside>
-        </div>
-      </main>
-      <SiteFooter />
-    </div>
+    <main className="wrap page" id="main-content">
+      <h1 className="big page-title up">Watch me build an Android app, <span className="mark">day by day.</span></h1>
+      <p className="page-lead soft up d1">Fifteen short videos, from “not day 1 yet” to a Reels counter on Google Play. The app is Rooko, and the series is complete.</p>
+      <SeriesGrid />
+      <section className="phase phase-last">
+        <h2>Day 15</h2>
+        <div><p>How much should an app like this cost? The last one is a post, not a video.</p><TransitionLink className="btn" href="/build-log/day-15">Read Day 15</TransitionLink></div>
+      </section>
+      <section className="phase phase-last">
+        <h2>Guide</h2>
+        <div><p>Want a process you can repeat? Use my PRD and SRS outline for your own app.</p><TransitionLink className="btn" href="/guides/app-prd-srs">Read the guide</TransitionLink></div>
+      </section>
+      <JsonLd data={structuredData} />
+    </main>
   );
 }

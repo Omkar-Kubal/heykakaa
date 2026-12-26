@@ -1,7 +1,8 @@
 import type { Metadata } from "next";
-import "./globals.css";
-import "./heykakaa.css";
+import "./site.css";
 import { FirebasePageViews } from "./components/firebase-page-views";
+import { SiteFooter } from "./components/site-footer";
+import { SiteHeader } from "./components/site-header";
 import { SiteMotion } from "./components/site-motion";
 import { AnalyticsConsentNotice } from "./components/analytics-consent-notice";
 
@@ -9,7 +10,7 @@ export const metadata: Metadata = {
   metadataBase: new URL("https://www.heykakaa.com"),
   title: "HeyKakaa | Android apps by Kaka",
   description:
-    "Meet Kaka, the independent Android app developer behind SyncSpend, SyncTasks, and Sync Focus. Explore the apps and follow the Rooko build log.",
+    "Android apps by Kaka, an independent developer, and the full build series behind one of them.",
   applicationName: "HeyKakaa",
   creator: "@hey.kakaa",
   robots: {
@@ -25,10 +26,13 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" className="dark hpvSLW_variable font-sans antialiased" style={{ colorScheme: "dark" }}>
-      <body>
+    <html lang="en">
+      <body className="site">
         <SiteMotion />
-        <div className="hk-site-content">{children}<FirebasePageViews /></div>
+        <SiteHeader />
+        {children}
+        <SiteFooter />
+        <FirebasePageViews />
         <AnalyticsConsentNotice />
       </body>
     </html>

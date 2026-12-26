@@ -1,6 +1,5 @@
 import type { Metadata } from "next";
-import { SiteHeader } from "../components/site-header";
-import { SiteFooter } from "../components/site-footer";
+import { androidApps } from "@/lib/android-apps";
 
 export const metadata: Metadata = {
   title: "Privacy Policy | HeyKakaa",
@@ -12,13 +11,11 @@ export default function PrivacyPage() {
   const formConfigured = Boolean(process.env.NEXT_PUBLIC_FORMSPREE_FORM_ID?.trim());
 
   return (
-    <div className="relative min-h-svh">
-      <SiteHeader />
       <main className="hk-page hk-legal-page" id="main-content">
         <article>
           <p className="hk-eyebrow">HeyKakaa</p>
           <h1>Privacy policy</h1>
-          <p className="hk-legal-updated">Last updated 23 November 2026</p>
+          <p className="hk-legal-updated">Last updated 26 December 2026</p>
           <p>
             This policy covers the heykakaa.com website. The Android apps have separate privacy policies linked below;
             those policies continue to govern data handled inside each app.
@@ -40,21 +37,33 @@ export default function PrivacyPage() {
             If you accept, the website measures page views, Google Play link clicks, and successful contact form submissions.
             The events include the page path and, for a Play click, the app name and button placement. The contact form’s
             name, email address, and message are not sent as Analytics event parameters. Google may process technical and
-            usage information under its own privacy terms. The connected Analytics property is intended to use a 14-month
-            event retention setting; the active property setting controls the actual retention period.
+            usage information under its own privacy terms. Google Analytics keeps event data for no longer than 14 months.
+            Totals in its reports, which do not identify you, can be kept longer.
           </p>
 
           <h2>Contact messages</h2>
           <p>
-            When the contact form is connected, the name, email address, and message you enter are sent to Formspree so the
+            When you send the contact form, the name, email address, and message you enter are sent to Formspree so the
             message can be delivered to the Proton Mail address above. Formspree processes the submission and its related
             technical information under its own privacy terms and service settings. A copy may remain in the email inbox
             after delivery. Do not include passwords, payment details, or other sensitive information in a message.
           </p>
           <p>
             {formConfigured
-              ? "The contact form is active. You can also contact Kaka directly at the email address above. A deletion or privacy request can be sent to that address."
-              : "The contact form is not active until its Formspree endpoint and recipient have been configured. You can contact Kaka directly at the email address above. A deletion or privacy request can be sent to that address."}
+              ? "You can also email Kaka directly at the address above."
+              : "The contact form is switched off right now. Please email Kaka directly at the address above."}
+          </p>
+
+          <h2>Hosting</h2>
+          <p>
+            The website is hosted by Vercel. Like any web host, Vercel processes technical information such as your IP
+            address, browser type, and the page requested in order to deliver the site and keep it secure.
+          </p>
+
+          <h2>Your requests</h2>
+          <p>
+            You can email the address above to ask what information this website holds about you, or to have it corrected or
+            deleted.
           </p>
 
           <h2>Cookies and browser storage</h2>
@@ -70,9 +79,7 @@ export default function PrivacyPage() {
             Those services handle information according to their own policies when you visit or use them.
           </p>
           <ul>
-            <li><a href="https://sites.google.com/view/sync-spend?usp=sharing" target="_blank" rel="noopener noreferrer">SyncSpend app privacy policy</a></li>
-            <li><a href="https://sites.google.com/view/synctask/home" target="_blank" rel="noopener noreferrer">SyncTasks app privacy policy</a></li>
-            <li><a href="https://sites.google.com/view/syncfocusprivacypolicy" target="_blank" rel="noopener noreferrer">Sync Focus app privacy policy</a></li>
+            {androidApps.map((app) => app.privacyUrl && <li key={app.id}><a href={app.privacyUrl} target="_blank" rel="noopener noreferrer">{app.name} app privacy policy</a></li>)}
           </ul>
 
           <h2>Changes</h2>
@@ -80,13 +87,7 @@ export default function PrivacyPage() {
             This policy may be updated when the website’s data practices change. The date at the top indicates the latest
             revision.
           </p>
-          <p className="hk-legal-callout">
-            This policy is a working draft. Confirm the Google Analytics retention setting, Formspree configuration, and
-            final legal wording before publishing it.
-          </p>
         </article>
       </main>
-      <SiteFooter />
-    </div>
   );
 }

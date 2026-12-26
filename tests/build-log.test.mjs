@@ -205,6 +205,14 @@ test("legacy introduction URLs redirect temporarily until Day 01 content exists"
   assert.ok(whenDayOneExists.some((redirect) => redirect.source === "/day-:day(\\d+)" && redirect.destination === "/build-log/day-:day"));
 });
 
+test("short and removed URLs forward to a live page", () => {
+  const destination = (source) => getBuildLogRedirects(true).find((redirect) => redirect.source === source)?.destination;
+
+  assert.equal(destination("/rooko"), "/projects/rooko");
+  assert.equal(destination("/roadmap"), "/projects");
+  assert.equal(destination("/projects/syncfocus"), "/projects/dog-on-couch");
+});
+
 test("a drafted Day 01 keeps the short URL on the published Introduction", () => {
   const dir = mkdtempSync(join(tmpdir(), "heykakaa-log-"));
   try {

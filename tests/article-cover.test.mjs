@@ -18,7 +18,7 @@ test("published Day 01 points to its supplied cover and Instagram post", () => {
   const entry = parseEntry(source, "day-01.md");
 
   assert.equal(entry.status, "published");
-  assert.equal(entry.date, "2026-11-13");
+  assert.equal(entry.date, "2026-11-14");
   assert.equal(entry.reelUrl, "https://www.instagram.com/p/DfuWSB5qeSn/");
   assert.ok(entry.coverImage);
   assert.ok(entry.coverAlt);

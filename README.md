@@ -1,6 +1,6 @@
 # HeyKakaa site
 
-Next.js creator site for `www.heykakaa.com`. It includes Home, Projects, Contact, an App #11 Build Log, a Roadmap placeholder, and Firebase Analytics page views.
+Next.js creator site for `www.heykakaa.com`. It includes Home, a page for each Android app, the Rooko build series, About, Contact, and Firebase Analytics page views.
 
 ## Run locally
 
@@ -42,20 +42,15 @@ route. `/day-1` and the old `/build-log/day-1` address redirect to
 
 ## Source and assets
 
-The project retains the App Router folder structure from `aushin19/appylab`. The visual reference is the AppyLab site shown in the supplied screenshots: its compiled stylesheet is kept in `app/globals.css` with local Figtree font URLs. HeyKakaa-specific layout and responsive rules are in `app/heykakaa.css`.
-
-The SyncSpend and SyncTasks gallery banners came from the corresponding live AppyLab Projects cards. The app icons and HeyKakaa avatar are kept in `public/assets/`.
+- `lib/android-apps.ts`: everything on the app pages. Update it with each Google Play release. When Hard as Rock goes live, set its `playUrl`, `privacyUrl`, `status`, `price` and first release.
+- `lib/series.ts`: the build series videos.
+- `app/site.css`: all styles.
+- `public/apps`, `public/videos`, `public/series`: app pictures, videos and video covers.
 
 ## Search visibility
 
 Search and crawl metadata is defined in the App Router pages. Submit the
 published sitemap in Google Search Console and follow
 [`docs/seo/search-console.md`](docs/seo/search-console.md) to check indexing
-and record query and page performance. The landscape article, guide, and app
-share images are generated from the supplied local covers and app assets with
-`npm run generate:seo-images`.
-
-## Later work
-
-The detailed Roadmap, Buttondown waitlist, and launch conversion flow are
-deferred until their content and timing are supplied.
+and record query and page performance. Share images are drawn at build time by the
+`opengraph-image.tsx` files.
