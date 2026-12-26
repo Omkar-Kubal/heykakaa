@@ -9,7 +9,7 @@ const colours: Record<AppId, [background: string, color: string]> = {
   spend: ["#0C0C0B", "#F4F2EE"],
   tasks: ["#2B55F5", "#FFFFFF"],
   rooko: ["#FFCF66", "#0B0B0B"],
-  nag: ["#FF7038", "#17130F"],
+  nag: ["#F86026", "#17130F"],
   dog: ["#B9CBDC", "#1D1B19"],
   rock: ["#3A2A7C", "#FFFFFF"],
 };
