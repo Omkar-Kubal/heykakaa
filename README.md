@@ -42,7 +42,7 @@ route. `/day-1` and the old `/build-log/day-1` address redirect to
 
 ## Source and assets
 
-- `lib/android-apps.ts`: everything on the app pages. Update it with each Google Play release. When Hard as Rock goes live, set its `playUrl`, `privacyUrl`, `status`, `price` and first release.
+- `lib/android-apps.ts`: everything on the app pages. Update it with each Google Play release.
 - `lib/series.ts`: the build series videos.
 - `app/site.css`: all styles.
 - `public/apps`, `public/videos`, `public/series`: app pictures, videos and video covers.

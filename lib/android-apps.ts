@@ -996,21 +996,21 @@ export const androidApps: AndroidApp[] = [
     "slug": "hard-as-rock",
     "name": "Hard as Rock",
     "seoTitle": "Rolling Rock Slingshot Game, Offline | Hard as Rock",
-    "seoDescription": "Hard as Rock is a 3D slingshot and rolling rock game for Android. 5 worlds, 100 stages and 10 giant bosses, all playable offline. Coming to Google Play.",
+    "seoDescription": "Hard as Rock is a 3D slingshot and rolling rock game for Android. 5 worlds, 100 stages and 10 giant bosses, all playable offline.",
     "schemaCategory": "GameApplication",
-    "playUrl": null,
-    "privacyUrl": null,
+    "playUrl": "https://play.google.com/store/apps/details?id=com.heykakaa.hardasrock",
+    "privacyUrl": "https://sites.google.com/view/hard-as-rock",
     "heading": "A rolling rock slingshot game you can play offline",
     "short": "Slingshot a rolling rock, smash everything and beat giant bosses in 3D. Offline!",
     "lineA": "Pull. Aim.",
     "lineB": "Let go!",
     "need": "I just want to smash something.",
     "tag": "Slingshot rolling game",
-    "status": "Coming to Google Play",
-    "price": "Free with optional extras",
-    "priceNote": "You watch an ad only when you choose to, for an extra reward. Prices appear here when the game goes live.",
+    "status": "Live on Google Play",
+    "price": "Free, extras ₹19 to ₹149",
+    "priceNote": "Free to play, with no ads. Extras are optional and cost ₹19 to ₹149 per item in India. Google Play shows the price for your country.",
     "proName": "Extras",
-    "proPrice": "Prices land with the launch",
+    "proPrice": "₹19 to ₹149",
     "icon": "/apps/hard-as-rock/icon.webp",
     "fan": [
       "/apps/hard-as-rock/s2.webp",
@@ -1029,28 +1029,28 @@ export const androidApps: AndroidApp[] = [
     ],
     "facts": [
       [
-        "Status",
-        "Coming soon"
+        "Version",
+        "1.0.1"
       ],
       [
-        "Worlds",
-        "5"
+        "Updated",
+        "27 Dec 2026"
       ],
       [
-        "Stages",
-        "100"
+        "Needs",
+        "Android 10+"
       ],
       [
-        "Bosses",
-        "10"
+        "Ads",
+        "None"
       ],
       [
         "Category",
-        "Game"
+        "Action game"
       ],
       [
-        "Plays",
-        "Offline"
+        "Rated",
+        "3+"
       ]
     ],
     "free": [
@@ -1062,8 +1062,7 @@ export const androidApps: AndroidApp[] = [
     ],
     "pro": [
       "Diamond packs",
-      "Skin and trail packs",
-      "No Ads"
+      "Skin and trail packs"
     ],
     "highlights": [
       [
@@ -1081,10 +1080,18 @@ export const androidApps: AndroidApp[] = [
     ],
     "releases": [
       {
-        "version": "1.0",
-        "date": "Soon",
+        "version": "1.0.1",
+        "date": "27 Dec 2026",
         "notes": [
-          "First release. The notes land here the day it goes live."
+          "New, smoother icons and buttons.",
+          "Sharper 3D picture on phones and in the menus."
+        ]
+      },
+      {
+        "version": "1.0.0",
+        "date": "26 Dec 2026",
+        "notes": [
+          "First release: 5 worlds, 100 stages and 10 giant bosses."
         ]
       }
     ],
@@ -1094,8 +1101,8 @@ export const androidApps: AndroidApp[] = [
         "Yes. Every stage works without internet."
       ],
       [
-        "Are there forced ads?",
-        "No. You watch an ad only when you choose to, for an extra reward."
+        "Are there ads?",
+        "No. This version shows no ads."
       ],
       [
         "How big is the game?",
@@ -1158,7 +1165,7 @@ export const androidApps: AndroidApp[] = [
       },
       {
         "heading": "Play offline",
-        "text": "No internet? No problem. You can play every stage offline. There are no forced ads: you watch an ad only when you choose to, for an extra reward. If you like slingshot games, rolling ball games or smash games, this rock is for you. How far can you roll?",
+        "text": "No internet? No problem. You can play every stage offline. Sign in to Google Play Games to save your progress online. If you like slingshot games, rolling ball games or smash games, this rock is for you. How far can you roll?",
         "items": []
       }
     ]
