@@ -35,7 +35,7 @@ export type AndroidApp = {
 
 export const playDeveloperUrl = "https://play.google.com/store/apps/dev?id=6025681523096125279";
 
-// Copied from the live Google Play listings on 26 December 2026. Update version, date and notes with each release.
+// Copied from the live Google Play listings on 2 January 2027. Update version, date and notes with each release.
 export const androidApps: AndroidApp[] = [
   {
     "id": "spend",
@@ -53,10 +53,10 @@ export const androidApps: AndroidApp[] = [
     "need": "Where did my money go?",
     "tag": "Expense tracker",
     "status": "Live on Google Play",
-    "price": "Free, Pro ₹49 to ₹129",
+    "price": "Free, Pro ₹49 to ₹199",
     "priceNote": "Pro comes as a monthly plan, a yearly plan or one lifetime purchase. Google Play shows the price for your country.",
     "proName": "Pro",
-    "proPrice": "₹49 to ₹129",
+    "proPrice": "₹49 to ₹199",
     "icon": "/apps/syncspend/icon.webp",
     "fan": [
       "/apps/syncspend/s2.webp",
@@ -76,11 +76,11 @@ export const androidApps: AndroidApp[] = [
     "facts": [
       [
         "Version",
-        "5.0.2"
+        "5.1.1"
       ],
       [
         "Updated",
-        "26 Dec 2026"
+        "2 Jan 2027"
       ],
       [
         "Needs",
@@ -128,6 +128,16 @@ export const androidApps: AndroidApp[] = [
       ]
     ],
     "releases": [
+      {
+        "version": "5.1.1",
+        "date": "2 Jan 2027",
+        "notes": [
+          "Fixed a crash when typing your PIN on the app lock screen.",
+          "Fixed a crash after connecting Notion.",
+          "Pro plans load again, so you can buy or restore Pro.",
+          "Fixed an error that could stop the app opening after an update."
+        ]
+      },
       {
         "version": "5.0.2",
         "date": "26 Dec 2026",
@@ -287,11 +297,11 @@ export const androidApps: AndroidApp[] = [
     "facts": [
       [
         "Version",
-        "2.0.0"
+        "2.1.1"
       ],
       [
         "Updated",
-        "17 Dec 2026"
+        "30 Dec 2026"
       ],
       [
         "Needs",
@@ -336,6 +346,13 @@ export const androidApps: AndroidApp[] = [
       ]
     ],
     "releases": [
+      {
+        "version": "2.1.1",
+        "date": "30 Dec 2026",
+        "notes": [
+          "After you finish a number of tasks, Google may ask you to rate SyncTasks. It never changes how the app works."
+        ]
+      },
       {
         "version": "2.0.0",
         "date": "17 Dec 2026",
@@ -442,7 +459,7 @@ export const androidApps: AndroidApp[] = [
     "playUrl": "https://play.google.com/store/apps/details?id=com.heykakaa.rooko",
     "privacyUrl": "https://sites.google.com/view/rooko/home",
     "heading": "The Reels and Shorts counter for people who doomscroll",
-    "short": "Go straight to creators & ideas that inspire you. Skip the endless Reels feed.",
+    "short": "See how many Reels & Shorts you watch each day. Set a daily limit with Pro.",
     "lineA": "Your thumb scrolls.",
     "lineB": "Rooko counts.",
     "need": "How many Reels was that?",
@@ -470,11 +487,11 @@ export const androidApps: AndroidApp[] = [
     "facts": [
       [
         "Version",
-        "2.0.0"
+        "2.0.1"
       ],
       [
         "Updated",
-        "15 Dec 2026"
+        "28 Dec 2026"
       ],
       [
         "Works with",
@@ -523,6 +540,13 @@ export const androidApps: AndroidApp[] = [
     ],
     "releases": [
       {
+        "version": "2.0.1",
+        "date": "28 Dec 2026",
+        "notes": [
+          "After several days of use, Google Play may ask once for a rating."
+        ]
+      },
+      {
         "version": "2.0.0",
         "date": "15 Dec 2026",
         "notes": [
@@ -555,7 +579,7 @@ export const androidApps: AndroidApp[] = [
     "description": [
       {
         "heading": "",
-        "text": "Open Instagram for one creator and lose an hour to Reels? Rooko helps you scroll for a reason. Save the creators, hashtags, and videos that inspire you, open them directly, and let Rooko guard you from the endless Reels and Shorts feed.",
+        "text": "Rooko is a free Reels counter and Shorts counter for Instagram and YouTube. A pair of eyes reacts as your number climbs, and charts show your day and week. With Rooko Pro, set a daily limit or a bedtime, and Rooko pauses the feed while messages and search keep working.",
         "items": []
       },
       {
@@ -657,11 +681,11 @@ export const androidApps: AndroidApp[] = [
     "facts": [
       [
         "Version",
-        "1.0.1"
+        "1.0.2"
       ],
       [
         "Updated",
-        "26 Dec 2026"
+        "28 Dec 2026"
       ],
       [
         "Needs",
@@ -709,6 +733,13 @@ export const androidApps: AndroidApp[] = [
       ]
     ],
     "releases": [
+      {
+        "version": "1.0.2",
+        "date": "28 Dec 2026",
+        "notes": [
+          "Nagbird may now ask you to rate it on Google Play. It asks once, after your fifth proved nag."
+        ]
+      },
       {
         "version": "1.0.1",
         "date": "26 Dec 2026",
@@ -844,10 +875,10 @@ export const androidApps: AndroidApp[] = [
     "need": "I can’t sit down and focus.",
     "tag": "Pomodoro focus timer",
     "status": "Live on Google Play",
-    "price": "Free",
-    "priceNote": "No ads, no account and no subscription. You unlock dogs and chairs with the bones you earn.",
-    "proName": "Pro",
-    "proPrice": "Free",
+    "price": "Free, Pro ₹129 once",
+    "priceNote": "No ads, no account and no subscription. You win bones from quests, or pay ₹129 once in India for Lifetime Pro. Google Play shows the price for your country.",
+    "proName": "Lifetime Pro",
+    "proPrice": "₹129 once",
     "icon": "/apps/dog-on-couch/icon.webp",
     "fan": [
       "/apps/dog-on-couch/s4.webp",
@@ -865,11 +896,11 @@ export const androidApps: AndroidApp[] = [
     "facts": [
       [
         "Version",
-        "1.0.0"
+        "2.0.0"
       ],
       [
         "Updated",
-        "23 Dec 2026"
+        "28 Dec 2026"
       ],
       [
         "Needs",
@@ -890,20 +921,24 @@ export const androidApps: AndroidApp[] = [
     ],
     "free": [
       "Focus timer with your own length",
-      "Earn bones for every focused minute",
+      "Daily and weekly quests that win bones",
       "Collect dogs and chairs",
       "Home screen widgets",
       "Focus stats and streaks"
     ],
-    "pro": [],
+    "pro": [
+      "Every dog and seat unlocked",
+      "No waiting for bones",
+      "Restore it free on a new phone"
+    ],
     "highlights": [
       [
         "One tap to start",
         "Set your minutes, press Start, and a dog curls up on the chair until you are done."
       ],
       [
-        "Bones for minutes",
-        "Every focused minute earns bones. Spend them on new dogs and new chairs."
+        "Quests for bones",
+        "Finish daily and weekly quests to win bones. Spend them on new dogs and new chairs."
       ],
       [
         "No pause button",
@@ -911,6 +946,15 @@ export const androidApps: AndroidApp[] = [
       ]
     ],
     "releases": [
+      {
+        "version": "2.0.0",
+        "date": "28 Dec 2026",
+        "notes": [
+          "Daily and weekly quests that win you bones, on a new Rewards page.",
+          "Lifetime Pro, a one-time purchase that unlocks every dog and seat.",
+          "Bone prices and rewards have changed to match the quests."
+        ]
+      },
       {
         "version": "1.0.0",
         "date": "23 Dec 2026",
@@ -930,7 +974,7 @@ export const androidApps: AndroidApp[] = [
       ],
       [
         "Is it free?",
-        "Yes. There are no ads and no subscription."
+        "Yes. Lifetime Pro is an optional one-time purchase. There are no ads and no subscription."
       ]
     ],
     "description": [
@@ -952,7 +996,12 @@ export const androidApps: AndroidApp[] = [
       },
       {
         "heading": "A study timer that rewards you",
-        "text": "Earn bones for every focused minute. Spend them to collect cute dogs and unlock new chairs, including a tire bed.",
+        "text": "Finish daily and weekly quests to win bones. Spend them to collect cute dogs and unlock new chairs, including a tire bed.",
+        "items": []
+      },
+      {
+        "heading": "Lifetime Pro (optional)",
+        "text": "One payment unlocks every dog and seat, with no waiting for bones. Restore it free on a new phone.",
         "items": []
       },
       {
@@ -1001,14 +1050,14 @@ export const androidApps: AndroidApp[] = [
     "playUrl": "https://play.google.com/store/apps/details?id=com.heykakaa.hardasrock",
     "privacyUrl": "https://sites.google.com/view/hard-as-rock",
     "heading": "A rolling rock slingshot game you can play offline",
-    "short": "Slingshot a rolling rock, smash everything and beat giant bosses in 3D. Offline!",
+    "short": "Slingshot a rolling rock downhill and smash everything. Offline, no forced ads.",
     "lineA": "Pull. Aim.",
     "lineB": "Let go!",
     "need": "I just want to smash something.",
     "tag": "Slingshot rolling game",
     "status": "Live on Google Play",
     "price": "Free, extras ₹19 to ₹149",
-    "priceNote": "Free to play, with no ads. Extras are optional and cost ₹19 to ₹149 per item in India. Google Play shows the price for your country.",
+    "priceNote": "Free to play, with no forced ads. You can choose to watch an ad for an extra reward. Extras, including a No Ads pack, are optional and cost ₹19 to ₹149 per item in India. Google Play shows the price for your country.",
     "proName": "Extras",
     "proPrice": "₹19 to ₹149",
     "icon": "/apps/hard-as-rock/icon.webp",
@@ -1030,11 +1079,11 @@ export const androidApps: AndroidApp[] = [
     "facts": [
       [
         "Version",
-        "1.0.1"
+        "1.1.0"
       ],
       [
         "Updated",
-        "27 Dec 2026"
+        "28 Dec 2026"
       ],
       [
         "Needs",
@@ -1042,7 +1091,7 @@ export const androidApps: AndroidApp[] = [
       ],
       [
         "Ads",
-        "None"
+        "Only if you choose"
       ],
       [
         "Category",
@@ -1062,7 +1111,8 @@ export const androidApps: AndroidApp[] = [
     ],
     "pro": [
       "Diamond packs",
-      "Skin and trail packs"
+      "Skin and trail packs",
+      "No Ads pack: same rewards, no ad to watch"
     ],
     "highlights": [
       [
@@ -1079,6 +1129,13 @@ export const androidApps: AndroidApp[] = [
       ]
     ],
     "releases": [
+      {
+        "version": "1.1.0",
+        "date": "28 Dec 2026",
+        "notes": [
+          "Choose to watch an ad for extra rewards, like x3 coins, an extra chest or a diamond. There are no forced ads."
+        ]
+      },
       {
         "version": "1.0.1",
         "date": "27 Dec 2026",
@@ -1102,7 +1159,7 @@ export const androidApps: AndroidApp[] = [
       ],
       [
         "Are there ads?",
-        "No. This version shows no ads."
+        "There are no forced ads. You watch one only when you choose to, for an extra reward. The No Ads pack gives the same rewards without one."
       ],
       [
         "How big is the game?",
@@ -1112,7 +1169,7 @@ export const androidApps: AndroidApp[] = [
     "description": [
       {
         "heading": "",
-        "text": "Pull back the slingshot, aim and let go! Hard as Rock is a 3D rolling rock game where you smash through everything on the road. Launch your rock, steer it down the track and crash into crates, towers, walls and dominoes. Hit ramps, ride loops, skip over water and slam down at the right moment. Every smash builds your combo, and every run earns coins for a stronger slingshot and a tougher rock.",
+        "text": "Hard as Rock is a rolling rock game with a slingshot. Pull back, launch your rock downhill and smash crates, towers and walls. 100 stages, 10 giant bosses, offline play and no forced ads. Launch your rock, steer it down the track and crash into crates, towers, walls and dominoes. Hit ramps, ride loops, skip over water and slam down at the right moment. Every smash builds your combo, and every run earns coins for a stronger slingshot and a tougher rock.",
         "items": []
       },
       {
@@ -1165,7 +1222,7 @@ export const androidApps: AndroidApp[] = [
       },
       {
         "heading": "Play offline",
-        "text": "No internet? No problem. You can play every stage offline. Sign in to Google Play Games to save your progress online. If you like slingshot games, rolling ball games or smash games, this rock is for you. How far can you roll?",
+        "text": "No internet? No problem. You can play every stage offline. Sign in to Google Play Games to save your progress online. There are no forced ads: you watch an ad only when you choose to, for an extra reward. If you like slingshot games, rolling ball games or smash games, this rock is for you. How far can you roll?",
         "items": []
       }
     ]

@@ -42,7 +42,7 @@ export default function Home() {
       <section className="wrap hero">
         <div>
           <h1 className="big up">I build Android apps and film the <span className="mark">whole thing.</span></h1>
-          <p className="lead up d1">Hey, I’m Kaka. Five of my apps are live on Google Play, the sixth is on its way, and you can watch how one of them got made.</p>
+          <p className="lead up d1">Hey, I’m Kaka. All six of my apps are live on Google Play, and you can watch how one of them got made.</p>
           <div className="row up d2">
             <TransitionLink className="btn" href="/projects">Find an app for you <ArrowRight /></TransitionLink>
             <TransitionLink className="btn ghost" href="/build-log">Watch the build</TransitionLink>
