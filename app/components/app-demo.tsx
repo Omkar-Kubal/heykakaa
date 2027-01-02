@@ -326,7 +326,16 @@ function RockDemo() {
   );
 }
 
-const demos: Record<AppId, () => React.JSX.Element> = { spend: SpendDemo, tasks: TasksDemo, rooko: RookoDemo, nag: NagDemo, dog: DogDemo, rock: RockDemo };
+/* Not released yet, so there is nothing to try: show the store banner. */
+function SlotDemo() {
+  return (
+    <div className="demo banner">
+      <Image src="/apps/dayslotter/banner.webp" alt="Dayslotter: see your free time, then fill it" width={1024} height={500} sizes="(max-width: 900px) 100vw, 600px" priority />
+    </div>
+  );
+}
+
+const demos: Record<AppId, () => React.JSX.Element> = { spend: SpendDemo, tasks: TasksDemo, rooko: RookoDemo, nag: NagDemo, dog: DogDemo, rock: RockDemo, slot: SlotDemo };
 
 export function AppDemo({ id }: { id: AppId }) {
   const Demo = demos[id];

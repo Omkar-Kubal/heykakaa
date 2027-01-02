@@ -52,7 +52,7 @@ export default async function AppPage({ params }: Props) {
               <div className="row up d2">
                 {app.playUrl
                   ? <PlayStoreLink className="btn" appName={app.name} placement="app_hero" href={app.playUrl}><Play size={18} />Get it on Google Play</PlayStoreLink>
-                  : <span className="soonchip">Coming to Google Play</span>}
+                  : <span className="soonchip">Coming soon to Google Play</span>}
                 <a className="btn ghost" href="#screens">See the screens</a>
               </div>
             </div>
@@ -64,6 +64,13 @@ export default async function AppPage({ params }: Props) {
 
       <Screenshots name={app.name} shots={app.shots} />
 
+      {app.tablets && (
+        <section className="wrap sec">
+          <h2 className="big h2" data-rv>On a tablet</h2>
+          <div className="tablets">{app.tablets.map((src, index) => <Image key={src} src={src} alt={`${app.name} tablet screenshot ${index + 1}`} width={960} height={540} sizes="(max-width: 700px) 100vw, 600px" data-rv />)}</div>
+        </section>
+      )}
+
       <section className="wrap highlights" aria-label={`Why ${app.name}`}>
         <div className="his">{app.highlights.map(([title, text]) => <div className="hi" key={title} data-rv><h2>{title}</h2><p className="soft">{text}</p></div>)}</div>
       </section>
@@ -71,10 +78,12 @@ export default async function AppPage({ params }: Props) {
       <section className="wrap sec two">
         <div><h2 className="big h2" data-rv>What it costs</h2><p className="soft price-note">{app.priceNote}</p></div>
         <div className="plans">
-          <div className="plan" data-rv>
-            <h3>Free</h3><p className="pr">₹0</p>
-            <ul>{app.free.map((item) => <li key={item}><Check /><span>{item}</span></li>)}</ul>
-          </div>
+          {app.free.length > 0 && (
+            <div className="plan" data-rv>
+              <h3>Free</h3><p className="pr">₹0</p>
+              <ul>{app.free.map((item) => <li key={item}><Check /><span>{item}</span></li>)}</ul>
+            </div>
+          )}
           {app.pro.length > 0 && (
             <div className={`plan themed t-${app.id}`} data-rv>
               <h3>{app.proName}</h3><p className="pr">{app.proPrice}</p>
@@ -84,17 +93,19 @@ export default async function AppPage({ params }: Props) {
         </div>
       </section>
 
-      <section className="wrap sec two">
-        <h2 className="big h2" data-rv>What’s new</h2>
-        <div>
-          {app.releases.map((release) => (
-            <div className="rel" key={release.version} data-rv>
-              <div><h3>{release.version}</h3><span className="soft">{release.date}</span></div>
-              <ul>{release.notes.map((note) => <li key={note}>{note}</li>)}</ul>
-            </div>
-          ))}
-        </div>
-      </section>
+      {app.releases.length > 0 && (
+        <section className="wrap sec two">
+          <h2 className="big h2" data-rv>What’s new</h2>
+          <div>
+            {app.releases.map((release) => (
+              <div className="rel" key={release.version} data-rv>
+                <div><h3>{release.version}</h3><span className="soft">{release.date}</span></div>
+                <ul>{release.notes.map((note) => <li key={note}>{note}</li>)}</ul>
+              </div>
+            ))}
+          </div>
+        </section>
+      )}
 
       <section className="wrap sec two">
         <h2 className="big h2" data-rv>Good questions</h2>

@@ -6,7 +6,7 @@ import { androidApps } from "@/lib/android-apps";
 import { prefersReducedMotion } from "@/lib/route-transition";
 import { TransitionLink } from "./transition-link";
 
-/** Kaka waving, with the six app icons drifting against the pointer. */
+/** Kaka waving, with the app icons drifting against the pointer. */
 export function HomeStage() {
   const stage = useRef<HTMLDivElement>(null);
 
@@ -41,9 +41,9 @@ export function HomeStage() {
         <path d="M128 148 Q150 172 172 148" stroke="#111" strokeWidth="5" fill="none" strokeLinecap="round" />
       </svg>
       {androidApps.map((app, index) => (
-        <TransitionLink key={app.id} className={`orb o${index}`} href={`/projects/${app.slug}`} app={app}>
+        <TransitionLink key={app.id} className={`orb o${index}${app.playUrl ? "" : " soon"}`} href={`/projects/${app.slug}`} app={app}>
           <Image className="icon" data-icon src={app.icon} alt="" width={136} height={136} priority />
-          <span>{app.name}</span>
+          <span>{app.playUrl ? app.name : "Soon"}</span>
         </TransitionLink>
       ))}
     </div>

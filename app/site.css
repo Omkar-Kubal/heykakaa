@@ -54,6 +54,7 @@ body{margin:0;background:#EDECEA}
 .o2{left:0;top:40%;--d:-30;animation-delay:.34s;width:128px}.o2 img{transform:rotate(6deg)}
 .o3{right:0;top:33%;--d:34;animation-delay:.46s;width:136px}.o3 img{transform:rotate(-6deg)}
 .o4{left:9%;bottom:4%;--d:20;animation-delay:.58s;width:120px}.o4 img{transform:rotate(-4deg)}
+.o6{left:calc(50% - 36px);top:0;--d:16;animation-delay:.82s}.o6 img{transform:rotate(-6deg)}.orb.soon{width:72px!important}.orb.soon span{opacity:1;transform:translate(-50%,0);top:auto;bottom:-9px}
 .o5{right:9%;bottom:3%;--d:-24;animation-delay:.7s}.o5 img{transform:rotate(10deg)}
 @keyframes drop{from{opacity:0;transform:translateY(-420px) rotate(-30deg)}}
 @keyframes wave{0%,40%,100%{transform:rotate(0)}6%,18%,30%{transform:rotate(-13deg)}12%,24%{transform:rotate(9deg)}}
@@ -68,6 +69,8 @@ body{margin:0;background:#EDECEA}
 .t-rooko{--bg:#FFCF66;--fg:#0B0B0B;--card:#0B0B0B;--cfg:#fff;--pop:#0B0B0B;--popfg:#fff}
 .t-nag{--bg:#F86026;--fg:#17130F;--card:#fff;--cfg:#17130F;--pop:#17130F;--popfg:#fff}
 .t-dog{--bg:#B9CBDC;--fg:#1d1b19;--card:#F3EEE6;--cfg:#1d1b19;--pop:#1d1b19;--popfg:#F3EEE6}
+.t-slot{--bg:#DCE8EB;--fg:#0F2D36;--card:#fff;--cfg:#0F2D36;--pop:#F6B93F;--popfg:#0F2D36}
+.t-slot .alt{color:#1F6473}
 .t-rock{--bg:#3A2A7C;--fg:#fff;--card:#5140a0;--cfg:#fff;--pop:#FFC83A;--popfg:#2a1b05}
 .t-paper{--bg:#EDECEA;--fg:#11140E}
 .themed{background:var(--bg);color:var(--fg)}
@@ -149,6 +152,8 @@ body{margin:0;background:#EDECEA}
 .ahero .lead{font-size:20px;max-width:520px;margin:22px 0 30px}
 .facts{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));margin-top:56px!important;border-top:2px solid;padding-top:20px!important;gap:16px}
 .facts dt{font-size:15px;opacity:.86}.facts dd{font-weight:700;font-size:20px;letter-spacing:-.02em;line-height:1.2}
+.demo.banner{min-height:0;padding:0;align-self:center}.demo.banner img{width:100%;height:auto;display:block}
+.tablets{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,440px),1fr));gap:18px;margin-top:28px}.tablets img{width:100%;height:auto;border-radius:24px;box-shadow:0 0 0 1px #0002}
 .soonchip{display:inline-flex;align-items:center;min-height:52px;padding:0 22px;border-radius:14px;background:var(--pop);color:var(--popfg);font-weight:600}
 
 .demo{position:relative;border-radius:32px;background:var(--card);color:var(--cfg);min-height:480px;padding:28px;display:flex;flex-direction:column;gap:18px;overflow:hidden}

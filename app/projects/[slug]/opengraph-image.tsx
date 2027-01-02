@@ -12,6 +12,7 @@ const colours: Record<AppId, [background: string, color: string]> = {
   nag: ["#F86026", "#17130F"],
   dog: ["#B9CBDC", "#1D1B19"],
   rock: ["#3A2A7C", "#FFFFFF"],
+  slot: ["#DCE8EB", "#0F2D36"],
 };
 
 export function generateStaticParams() {

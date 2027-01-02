@@ -1,4 +1,4 @@
-export type AppId = "spend" | "tasks" | "rooko" | "nag" | "dog" | "rock";
+export type AppId = "spend" | "tasks" | "rooko" | "nag" | "dog" | "rock" | "slot";
 
 export type AndroidApp = {
   id: AppId;
@@ -24,6 +24,7 @@ export type AndroidApp = {
   icon: string;
   fan: string[];
   shots: string[];
+  tablets?: string[];
   facts: [string, string][];
   free: string[];
   pro: string[];
@@ -1223,6 +1224,172 @@ export const androidApps: AndroidApp[] = [
       {
         "heading": "Play offline",
         "text": "No internet? No problem. You can play every stage offline. Sign in to Google Play Games to save your progress online. There are no forced ads: you watch an ad only when you choose to, for an extra reward. If you like slingshot games, rolling ball games or smash games, this rock is for you. How far can you roll?",
+        "items": []
+      }
+    ]
+  },
+  {
+    "id": "slot",
+    "slug": "dayslotter",
+    "name": "Dayslotter",
+    "seoTitle": "Day Planner for Your Free Time, Coming Soon | Dayslotter",
+    "seoDescription": "Dayslotter is a day planner for Android that finds the gaps in your calendar and fits your tasks in. Coming soon to Google Play.",
+    "schemaCategory": "ProductivityApplication",
+    "playUrl": null,
+    "privacyUrl": "https://sites.google.com/view/dayslotter",
+    "heading": "A daily planner that shows your free time",
+    "short": "Day planner that finds the gaps in your calendar and fits your tasks in.",
+    "lineA": "See your",
+    "lineB": "free time.",
+    "need": "When can I fit this in?",
+    "tag": "Day planner",
+    "status": "Coming soon",
+    "price": "Coming soon",
+    "priceNote": "You pay once. There are no subscriptions and nothing else to buy.",
+    "proName": "One payment",
+    "proPrice": "Pay once",
+    "icon": "/apps/dayslotter/icon.webp",
+    "fan": [
+      "/apps/dayslotter/s2.webp",
+      "/apps/dayslotter/s1.webp",
+      "/apps/dayslotter/s3.webp"
+    ],
+    "shots": [
+      "/apps/dayslotter/s1.webp",
+      "/apps/dayslotter/s2.webp",
+      "/apps/dayslotter/s3.webp",
+      "/apps/dayslotter/s4.webp",
+      "/apps/dayslotter/s5.webp",
+      "/apps/dayslotter/s6.webp",
+      "/apps/dayslotter/s7.webp",
+      "/apps/dayslotter/s8.webp"
+    ],
+    "tablets": [
+      "/apps/dayslotter/t1.webp",
+      "/apps/dayslotter/t2.webp",
+      "/apps/dayslotter/t3.webp",
+      "/apps/dayslotter/t4.webp"
+    ],
+    "facts": [
+      [
+        "Status",
+        "Coming soon"
+      ],
+      [
+        "Category",
+        "Productivity"
+      ],
+      [
+        "Works on",
+        "Phones and tablets"
+      ],
+      [
+        "Ads",
+        "None"
+      ],
+      [
+        "Internet access",
+        "None"
+      ],
+      [
+        "Account",
+        "None"
+      ]
+    ],
+    "free": [],
+    "pro": [
+      "Your day, week and month with the gaps",
+      "A to do list with reminders and repeating tasks",
+      "Three home screen widgets",
+      "No subscription, no ads, no tracking"
+    ],
+    "highlights": [
+      [
+        "See your free time",
+        "The time you have left today sits at the top of the screen, and every gap shows its length."
+      ],
+      [
+        "Drag a task into a gap",
+        "Gaps that are too short are marked before you let go."
+      ],
+      [
+        "Stays on your phone",
+        "It reads your calendar and never changes it. The app has no internet access."
+      ]
+    ],
+    "releases": [],
+    "faq": [
+      [
+        "Can I get it now?",
+        "Not yet. Dayslotter is coming soon to Google Play."
+      ],
+      [
+        "Does it change my calendar?",
+        "No. It can read your calendar but never change it."
+      ],
+      [
+        "Which calendars does it work with?",
+        "Calendars that are synced to your phone, such as Google Calendar."
+      ],
+      [
+        "Is it a subscription?",
+        "No. You pay once, and there is nothing else to buy."
+      ]
+    ],
+    "description": [
+      {
+        "heading": "",
+        "text": "Dayslotter is a daily planner that shows the free time in your calendar, so you can see where your tasks fit. Most calendar apps show when you are busy. This day planner shows when you are free. It reads the calendars already on your phone, adds up the time you have left today, and lets you drag each task into a gap.",
+        "items": []
+      },
+      {
+        "heading": "See your free time",
+        "text": "",
+        "items": [
+          "The time you have left today, at the top of the screen",
+          "Your day as a page of hours, with the length of every gap",
+          "A weekly planner and a month view that show which days have room"
+        ]
+      },
+      {
+        "heading": "Plan your day",
+        "text": "",
+        "items": [
+          "Hold a task and drag it into any gap that is long enough",
+          "Gaps that are too short are marked before you let go",
+          "Type it once: \"Gym 45 min friday 6pm\" sets the day, time and length",
+          "Undo a move with one tap"
+        ]
+      },
+      {
+        "heading": "A to do list with a place in your day",
+        "text": "",
+        "items": [
+          "Keep a task list, then give each task a time slot",
+          "Repeating tasks for routines, with steps and notes",
+          "A reminder for each task: mark it done, wait 10 minutes, or move it to the next gap",
+          "An optional morning summary of your free time"
+        ]
+      },
+      {
+        "heading": "On your home screen",
+        "text": "",
+        "items": [
+          "Three widgets: your day, what is next, and add a task"
+        ]
+      },
+      {
+        "heading": "Private by design",
+        "text": "",
+        "items": [
+          "Your calendar stays on your phone. The app has no internet access",
+          "It can read your calendar but never change it",
+          "No account, no ads, no tracking"
+        ]
+      },
+      {
+        "heading": "Good for time blocking",
+        "text": "If you plan with time blocking, or just want to know whether a task fits between two meetings, Dayslotter does the counting for you. Use it as a schedule planner for work, study or home.",
         "items": []
       }
     ]

@@ -21,14 +21,14 @@ test("app structured data describes the real app without invented ratings", () =
 });
 
 test("an app that is not live has no store link, version or offer", () => {
-  const [schema] = createAppSchema({ ...findApp("hard-as-rock"), playUrl: null })["@graph"];
+  const [schema] = createAppSchema(findApp("dayslotter"))["@graph"];
 
   for (const key of ["downloadUrl", "installUrl", "softwareVersion", "offers"]) assert.equal(key in schema, false);
 });
 
 test("every app picture exists and every slug is unique", () => {
   for (const app of androidApps) {
-    for (const src of [app.icon, ...app.fan, ...app.shots]) assert.ok(existsSync(join("public", src)), src);
+    for (const src of [app.icon, ...app.fan, ...app.shots, ...(app.tablets ?? [])]) assert.ok(existsSync(join("public", src)), src);
   }
   assert.equal(new Set(androidApps.map((app) => app.slug)).size, androidApps.length);
 });
